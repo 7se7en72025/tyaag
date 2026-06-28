@@ -41,13 +41,11 @@ dependencies:
   confetti: ^0.7.0
 
   # Haptics & audio
-  vibration: ^1.8.4
   audioplayers: ^6.1.0
 
   # Screenshot / share
   screenshot: ^3.0.0
   share_plus: ^10.1.4
-  image_gallery_saver: ^2.0.3
 
   # Utilities
   intl: ^0.20.0
